@@ -1,6 +1,11 @@
 # dependencies
 node_modules
 
+# environment variables
+.env
+.env.local
+speed
+
 # yarn
 .yarn/*
 !.yarn/patches
